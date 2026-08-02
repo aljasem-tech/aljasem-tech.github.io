@@ -17,19 +17,45 @@
             rel="stylesheet">
     <!-- Favicon (inline SVG) -->
     <link rel="icon"
-          href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23343a40'/%3E%3Ctext x='50' y='55' font-size='50' fill='%23ffffff' font-family='Segoe UI, Tahoma, Geneva, Verdana, sans-serif' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+          href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%232563eb'/%3E%3Ctext x='50' y='58' font-size='38' fill='%23ffffff' font-family='Segoe UI, Tahoma, Geneva, Verdana, sans-serif' font-weight='700' text-anchor='middle'%3EKA%3C/text%3E%3C/svg%3E">
     <!-- Open Graph / Twitter -->
-    <meta property="og:title" content="Khaldoun Aljasem | Software Engineer"/>
+    <meta property="og:title" content="Khaldoun Aljasem | Lead Data Engineer"/>
     <meta property="og:description"
-          content="Experienced Data Engineer and Software Developer — portfolio and services."/>
+          content="I design and lead cloud-native data platforms on AWS — turning operational data into reliable, actionable products."/>
     <meta property="og:type" content="website"/>
     <meta property="og:url" content="https://aljasem-tech.github.io/"/>
     <meta name="twitter:card" content="summary_large_image"/>
-    <meta name="twitter:title" content="Khaldoun Aljasem | Software Engineer"/>
+    <meta name="twitter:title" content="Khaldoun Aljasem | Lead Data Engineer"/>
     <meta name="twitter:description"
-          content="Experienced Data Engineer and Software Developer — portfolio and services."/>
-    <meta name="theme-color" content="#343a40"/>
+          content="I design and lead cloud-native data platforms on AWS — turning operational data into reliable, actionable products."/>
+    <meta name="theme-color" content="#2563eb"/>
 
+    <!-- Structured Data: helps Google show a knowledge panel / rich result for your name -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Khaldoun Aljasem",
+            "jobTitle": "Lead Data Engineer",
+            "url": "https://aljasem-tech.github.io/",
+            "sameAs": [
+                "https://www.linkedin.com/in/khaldoun-aljasem/",
+                "https://github.com/aljasem-tech"
+            ],
+            "worksFor": {
+                "@type": "Organization",
+                "name": "Hella Gutmann Solutions GmbH"
+            },
+            "knowsAbout": [
+                "Data Engineering",
+                "AWS",
+                "Python",
+                "Data Architecture",
+                "ETL",
+                "Cloud Platforms"
+            ]
+        }
+    </script>
 </head>
 
 <body>
@@ -49,8 +75,11 @@
                 <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
                 <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
                 <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
                 <li class="nav-item"><a class="nav-link" href="#languages">Languages</a></li>
                 <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://aljasem-tech.blogspot.com/"
+                                        target="_blank" rel="noopener noreferrer">Blog</a></li>
                 <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                 <li class="nav-item">
                     <button class="nav-link btn btn-link" id="themeToggle" aria-label="Toggle theme">
@@ -64,10 +93,18 @@
 
 <header class="text-center py-5 reveal">
     <div class="container">
-        <h1>Welcome to My Personal Website</h1>
-        <p class="lead">I am Khaldoun Aljasem, an experienced Data Engineer and Software Developer.</p>
-        <div class="d-flex justify-content-center gap-3">
-            <a class="btn btn-primary" href="https://www.linkedin.com/in/khaldoun-aljasem/" target="_blank"
+        <!-- Photo lives at assets/img/profile.jpg in the repo. Falls back to initials if the file is missing. -->
+        <div class="hero-photo mx-auto mb-4">
+            <img src="assets/img/profile.jpg" alt="Khaldoun Aljasem"
+                 onerror="this.replaceWith(Object.assign(document.createElement('span'), {textContent:'KA'}))">
+        </div>
+        <h1>Lead Data Engineer building cloud-native data platforms on AWS</h1>
+        <p class="lead">I'm Khaldoun Aljasem — I design, build, and lead data architectures that turn operational
+            data into reliable products, and I take on select software automation projects on the side.</p>
+        <p class="location-line"><i class="fas fa-location-dot me-2"></i>Freiburg im Breisgau, Germany</p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <a class="btn btn-primary" href="#contact"><i class="fas fa-paper-plane me-2"></i>Let's Talk</a>
+            <a class="btn btn-outline-light" href="https://www.linkedin.com/in/khaldoun-aljasem/" target="_blank"
                rel="noopener noreferrer"><i class="fab fa-linkedin me-2"></i>LinkedIn</a>
             <a class="btn btn-outline-light" href="Khaldoun_Aljasem_CV.pdf" target="_blank" download><i
                     class="fas fa-download me-2"></i>Download
@@ -79,17 +116,25 @@
 <section class="py-5 reveal" id="about">
     <div class="container">
         <h2>About Me</h2>
-        <p>Experienced software engineer with expertise in data engineering and embedded software development.
-            Proficient in C++, VxWorks, Python, MySQL, and enterprise architecture. Skilled in OOP, real-time
-            programming, and industrial fieldbuses (SERCOS3). Familiar with CoDeSys V3 and an expert in AWS
-            services. I
-            have developed a strong foundation in tools like PyCharm, WindRiver Workbench, Visual Studio, QtCreator,
-            and
-            C++ Builder. Proficient in utilizing code analysis tools such as Klockwork and SonarQube. Well-versed in
-            project management tools including Jira and Confluence, as well as version control systems like GIT,
-            Subversion, and Gerrit. Experienced with virtualization tools like VMware and CI/CD platforms such as
-            Jenkins, BuildBot, and Apache Airflow. Additionally, I specialize in data visualization and dashboarding
-            through Apache Superset. Adaptable to agile development methodologies.</p>
+        <p>Lead Data Engineer at Hella Gutmann Solutions with a strong focus on building scalable, cloud‑native data
+            platforms that turn operational data into actionable insights for the business.
+            I design and lead the implementation of robust data architectures and pipelines, aligning technical
+            decisions with product and business goals while mentoring engineers and fostering high‑quality engineering
+            practices.
+            My core toolkit centers around Python and SQL, modern data engineering frameworks, and AWS services for
+            storage, processing, and orchestration of batch and streaming data workloads.
+            I have extensive experience with CI/CD for data, data quality by design, and building well‑governed,
+            observable data products that reliably serve analytics, dashboards, and downstream applications.
+            Beyond pipelines, I enjoy enabling stakeholders through self‑service analytics, data modeling, and
+            interactive dashboards (for example with Apache Superset), so teams can explore their data safely and
+            consistently.
+            I work closely with cross‑functional partners to translate ambiguous requirements into clear technical
+            designs, then drive delivery from concept to production.
+            Outside my core role, I’m passionate about automation, developer productivity, and building small software
+            products end-to-end — including <strong>Azan Times</strong>, a free multilingual Alexa skill I designed,
+            built, and published solo, now reaching 250+ unique users and 1,000+ sessions a month.
+            If you’re interested in data platforms, analytics products, or automation—whether in automotive, SaaS, or
+            related domains—I’m always open to connect.</p>
     </div>
 </section>
 
@@ -240,6 +285,97 @@
                 </div>
             </div>
         </div>
+    </div>
+</section>
+
+<section id="projects" class="py-5 reveal bg-light">
+    <div class="container">
+        <h2>Projects</h2>
+        <p class="lead">A selection of tools and products I've built and shipped — from a live voice app with real
+            users to workflow automation.</p>
+        <div class="row g-4">
+            <div class="col-12">
+                <div class="card h-100 project-featured">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                            <h5 class="card-title mb-0"><i class="fas fa-microphone-lines text-primary me-2"></i>Azan
+                                Times — Amazon Alexa Skill</h5>
+                            <span class="badge bg-primary text-white p-2"><i
+                                    class="fas fa-signal me-1"></i>Live in Production</span>
+                        </div>
+                        <p class="card-text mt-2">A free Alexa skill that gives Muslim users accurate Islamic prayer
+                            (Azan) times for their location, on demand or via daily briefing. Built and published
+                            solo — covering skill design, backend logic, and the Amazon certification process — and
+                            live since January 2026 in Arabic, English, and German.</p>
+                        <div class="row g-3 project-stats">
+                            <div class="col-6 col-md-3">
+                                <div class="stat-number">250+</div>
+                                <div class="stat-label">Unique users (last 30 days)</div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="stat-number">1,000+</div>
+                                <div class="stat-label">Sessions (last 30 days)</div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="stat-number">3</div>
+                                <div class="stat-label">Languages: AR / EN / DE</div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="stat-number">Free</div>
+                                <div class="stat-label">Live since Jan 2026</div>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-wrap gap-2 mt-3">
+                            <span class="badge border p-2">Alexa Skills Kit</span>
+                            <span class="badge border p-2">Voice UX</span>
+                            <span class="badge border p-2">Multilingual</span>
+                            <span class="badge border p-2">Localization</span>
+                        </div>
+                        <a class="btn btn-primary mt-3" href="https://www.amazon.de/dp/B0GF3GM9MB/" target="_blank"
+                           rel="noopener noreferrer"><i class="fab fa-amazon me-2"></i>View on Amazon</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-file-word text-primary me-2"></i>Personalized Exam
+                            Script Generator</h5>
+                        <p class="card-text">A Python tool that automates the production of personalized exam
+                            scripts for students. It takes a base Word (.docx) document and, for every student in a
+                            class list, generates an individual copy with their name automatically inserted into the
+                            header, footer, and as a diagonal watermark on every page — then exports each version to
+                            PDF. What used to be manual, error-prone editing per student became a single batch run.
+                        </p>
+                        <div class="d-flex flex-wrap gap-2 mt-3">
+                            <span class="badge border p-2">Python</span>
+                            <span class="badge border p-2">python-docx</span>
+                            <span class="badge border p-2">DOCX → PDF</span>
+                            <span class="badge border p-2">Batch Automation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-database text-primary me-2"></i>Cloud Data Platform
+                            @ Hella Gutmann</h5>
+                        <p class="card-text">Led the architecture and build-out of a cloud-native data platform on
+                            AWS (Glue, OpenSearch, DynamoDB, Terraform) serving operational analytics across the
+                            organization. See the Experience section for details, or connect with me on LinkedIn to
+                            discuss specifics.</p>
+                        <div class="d-flex flex-wrap gap-2 mt-3">
+                            <span class="badge border p-2">AWS</span>
+                            <span class="badge border p-2">Terraform</span>
+                            <span class="badge border p-2">Data Architecture</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p class="text-muted mt-4 mb-0"><i class="fas fa-circle-info me-2"></i>More projects in progress — this
+            section will grow as I open-source additional utilities.</p>
     </div>
 </section>
 
@@ -402,20 +538,25 @@
 <section class="py-5 reveal" id="contact">
     <div class="container">
         <h2>Contact Me</h2>
-        <form action="#" method="POST">
+        <p class="lead">Have a project in mind, or want to talk data platforms? Send a message below, or email me
+            directly.</p>
+        <form action="https://formspree.io/f/xjgnqdwr" method="POST" id="contactForm">
             <div class="mb-3">
                 <label class="form-label" for="name">Name</label>
-                <input class="form-control" id="name" required type="text">
+                <input class="form-control" id="name" name="name" required type="text">
             </div>
             <div class="mb-3">
                 <label class="form-label" for="email">Email</label>
-                <input class="form-control" id="email" required type="email">
+                <input class="form-control" id="email" name="_replyto" required type="email">
             </div>
             <div class="mb-3">
                 <label class="form-label" for="message">Message</label>
-                <textarea class="form-control" id="message" required rows="4"></textarea>
+                <textarea class="form-control" id="message" name="message" required rows="4"></textarea>
             </div>
-            <button class="btn btn-primary" type="submit">Send Message</button>
+            <div class="d-flex align-items-center gap-3 flex-wrap">
+                <button class="btn btn-primary" type="submit">Send Message</button>
+                <a class="text-muted" href="mailto:k.aljasem.tech@example.com">or email me directly</a>
+            </div>
         </form>
     </div>
 </section>
@@ -427,6 +568,10 @@
             <a class="text-decoration-none me-3" href="https://www.linkedin.com/in/khaldoun-aljasem/"
                target="_blank" rel="noopener noreferrer">
                 <i class="fab fa-linkedin fa-lg"></i>
+            </a>
+            <a class="text-decoration-none me-3" href="https://aljasem-tech.blogspot.com/"
+               target="_blank" rel="noopener noreferrer" aria-label="Blog">
+                <i class="fab fa-blogger-b fa-lg"></i>
             </a>
             <a class="text-decoration-none" href="https://github.com/aljasem-tech" target="_blank"
                rel="noopener noreferrer">
@@ -469,7 +614,7 @@
     });
 
     backToTop.addEventListener('click', () => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        window.scrollTo({top: 0, behavior: 'smooth'});
     });
 
     // Modern Scroll Logic
@@ -491,7 +636,7 @@
                 entry.target.classList.add('active');
             }
         });
-    }, { threshold: 0.15 });
+    }, {threshold: 0.15});
 
     document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach((el) => {
         revealObserver.observe(el);

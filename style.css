@@ -97,10 +97,8 @@
     color: var(--text-main) !important;
 }
 
-[data-theme="dark"] .badge {
-    background-color: #334155 !important;
-    color: #f1f5f9 !important;
-    border-color: #475569 !important;
+[data-theme="dark"] .text-muted {
+    color: var(--text-muted) !important;
 }
 
 [data-theme="dark"] .form-control::placeholder {
@@ -227,8 +225,13 @@ h5 {
 
 /* Header Styles */
 header {
-    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    background-color: var(--bg-white);
+    color: var(--text-main);
     padding: 100px 0 !important;
+}
+
+[data-theme="dark"] header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
     color: white;
 }
 
@@ -257,26 +260,38 @@ header {
     object-fit: cover;
 }
 
-.location-line {
-    color: #94a3b8;
-    font-size: 0.95rem;
-    margin-bottom: 2rem;
-    animation: fadeInUp 0.8s ease-out 0.3s both;
-}
-
 header h1 {
-    color: white;
+    color: var(--text-main);
     font-size: 2.75rem;
     max-width: 780px;
     margin: 0 auto 1.5rem;
     animation: fadeInDown 0.8s ease-out;
 }
 
+[data-theme="dark"] header h1 {
+    color: white;
+}
+
 header .lead {
-    color: #94a3b8;
+    color: var(--text-muted);
     font-size: 1.25rem;
     margin-bottom: 2rem;
     animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+
+[data-theme="dark"] header .lead {
+    color: #94a3b8;
+}
+
+.location-line {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+    animation: fadeInUp 0.8s ease-out 0.3s both;
+}
+
+[data-theme="dark"] .location-line {
+    color: #94a3b8;
 }
 
 header .btn {
@@ -406,6 +421,45 @@ footer .fab {
 
 footer .fab:hover {
     color: var(--primary-color);
+}
+
+/* Respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    body {
+        transition: none !important;
+    }
+
+    .reveal,
+    .reveal-left,
+    .reveal-right {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    .hero-photo,
+    header h1,
+    header .lead,
+    .location-line,
+    header .btn {
+        animation: none !important;
+    }
+
+    .card {
+        transition: none !important;
+    }
+
+    .card:hover {
+        transform: none !important;
+    }
+
+    #backToTop {
+        transition: none !important;
+    }
 }
 
 /* Responsive Styles */

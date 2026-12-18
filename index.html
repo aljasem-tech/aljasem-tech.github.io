@@ -648,57 +648,6 @@
     });
 </script>
 
-<script>
-// Language toggle (EN/DE) for navigation, headings, services and contact
-(function () {
-    var de = {
-        "About Me": "Über mich", "Experience": "Erfahrung", "Skills": "Kenntnisse",
-        "Projects": "Projekte", "Languages": "Sprachen", "Services": "Leistungen",
-        "Contact": "Kontakt", "Contact Me": "Kontakt",
-        "Lead Data Engineer building cloud-native data platforms on AWS":
-            "Lead Data Engineer für cloud-native Datenplattformen auf AWS",
-        "AWS Data Platform Architecture Review": "Architektur-Review: AWS-Datenplattform",
-        "Pipeline Build / Rescue Sprint": "Pipeline-Aufbau / Rettungs-Sprint",
-        "Data Quality, Airflow Reliability & AWS Cost Audit":
-            "Audit: Datenqualität, Airflow-Zuverlässigkeit & AWS-Kosten",
-        "Custom Automation Software, Built to Order": "Automatisierungssoftware nach Maß",
-        "Send Message": "Nachricht senden", "or email me directly": "oder direkt per E-Mail",
-        "Name": "Name", "Email": "E-Mail", "Message": "Nachricht"
-    };
-    var lead = document.querySelector('#services .lead');
-    var leadEn = lead ? lead.innerHTML : '';
-    var leadDe = 'Ich übernehme neben meiner Haupttätigkeit eine begrenzte Zahl von Senior-Engagements — ' +
-        'typischerweise <strong>5–8 Stunden pro Woche, remote und async-first</strong>, mit vorab vereinbarten ' +
-        'Terminen. Klarer schriftlicher Umfang und Festpreis vor Beginn; kein On-Call, kein Same-Day-Turnaround, ' +
-        'keine Übergaben. Tagessatz <strong>800 €</strong> (≈ 100 €/Stunde).';
-    var contactLead = document.querySelector('#contact .lead');
-    var contactEn = contactLead ? contactLead.innerHTML : '';
-    var contactDe = 'Haben Sie ein Datenplattform-Problem, das zu einem der obigen Pakete passt? ' +
-        'Senden Sie eine Nachricht mit ein paar Zeilen zu Ihrem Stack und Zeitplan, oder schreiben Sie mir direkt per E-Mail.';
-    var els = document.querySelectorAll('nav .nav-link, h1, h2, #services .card-title, #contact label, #contact button, #contact a');
-    els.forEach(function (el) {
-        var t = el.textContent.trim();
-        if (de[t]) { el.setAttribute('data-i18n-en', t); el.setAttribute('data-i18n-de', de[t]); }
-    });
-    var btn = document.getElementById('langToggle');
-    function apply(lang) {
-        document.querySelectorAll('[data-i18n-en]').forEach(function (el) {
-            el.textContent = lang === 'de' ? el.getAttribute('data-i18n-de') : el.getAttribute('data-i18n-en');
-        });
-        if (lead) lead.innerHTML = lang === 'de' ? leadDe : leadEn;
-        if (contactLead) contactLead.innerHTML = lang === 'de' ? contactDe : contactEn;
-        document.documentElement.lang = lang;
-        btn.textContent = lang === 'de' ? 'EN' : 'DE';
-        try { localStorage.setItem('lang', lang); } catch (e) {}
-    }
-    var saved = 'en';
-    try { saved = localStorage.getItem('lang') || 'en'; } catch (e) {}
-    apply(saved);
-    btn.addEventListener('click', function () {
-        apply(document.documentElement.lang === 'de' ? 'en' : 'de');
-    });
-})();
-</script>
 
 <script>
 // Full EN/DE language toggle

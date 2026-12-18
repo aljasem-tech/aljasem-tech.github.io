@@ -79,6 +79,7 @@
                                         target="_blank" rel="noopener noreferrer">Blog</a></li>
                 <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                 <li class="nav-item">
+                    <button class="nav-link btn btn-link" id="langToggle" aria-label="Sprache wechseln / Switch language">DE</button>
                     <button class="nav-link btn btn-link" id="themeToggle" aria-label="Toggle theme">
                         <i class="fas fa-moon"></i>
                     </button>
@@ -344,8 +345,18 @@
                         <p class="card-text mt-2">An open-source Python library providing async connectors for
                             multiple data sources — S3, OpenSearch, Athena, MySQL, SQL Server, and local files —
                             through a single, consistent API, with pluggable AI hooks and resumable multipart S3
-                            uploads. 2,000+ downloads on PyPI since launch, MIT licensed, with new connectors and
+                            uploads. MIT licensed, with new connectors and
                             features shipping regularly.</p>
+                        <p class="card-text mt-2">
+                            <a href="https://pepy.tech/projects/multids" target="_blank" rel="noopener noreferrer">
+                                <img alt="multids PyPI downloads"
+                                     src="https://static.pepy.tech/personalized-badge/multids?period=total&amp;units=INTERNATIONAL_SYSTEM&amp;left_color=BLACK&amp;right_color=GREEN&amp;left_text=PyPI%20downloads">
+                            </a>
+                            <a href="https://pepy.tech/projects/multids" target="_blank" rel="noopener noreferrer">
+                                <img alt="multids PyPI downloads in the last 30 days"
+                                     src="https://static.pepy.tech/personalized-badge/multids?period=month&amp;units=INTERNATIONAL_SYSTEM&amp;left_color=BLACK&amp;right_color=BLUE&amp;left_text=downloads%20%2F%20month">
+                            </a>
+                        </p>
                         <div class="d-flex flex-wrap gap-2 mt-3">
                             <span class="badge border p-2">Python (async)</span>
                             <span class="badge border p-2">S3 / OpenSearch / Athena</span>
@@ -488,6 +499,23 @@
             </div>
         </div>
 
+        <div class="row">
+            <div class="col-md-12 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Custom Automation Software, Built to Order</h5>
+                        <p class="card-text">Small, purpose-built automation tools for your exact workflow —
+                            personalised PDF generation from Word templates and Excel/CSV data (like my Student PDF Generator), document and report generation, data collection and processing, file and system
+                            integration, and repetitive manual work turned into a reliable program. Python,
+                            SQL and AWS, or a Windows desktop tool if that is what your team needs. Scoped
+                            together first, then built in small, reviewable steps.</p>
+                        <p class="card-text"><strong>€100/hour</strong>, or a <strong>fixed price agreed in
+                            advance</strong> once the scope is clear.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <p>Not sure which fits? Describe the problem in the contact form below and I will tell you honestly
             whether I am the right person — and if not, who is.</p>
     </div>
@@ -521,6 +549,7 @@
 <footer class="text-center py-4">
     <div class="container">
         <p>&copy; 2026 Khaldoun Aljasem. All rights reserved.</p>
+        <p><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
         <div>
             <a class="text-decoration-none me-3" href="https://www.linkedin.com/in/khaldoun-aljasem/"
                target="_blank" rel="noopener noreferrer">
@@ -617,6 +646,58 @@
             }
         });
     });
+</script>
+
+<script>
+// Language toggle (EN/DE) for navigation, headings, services and contact
+(function () {
+    var de = {
+        "About Me": "Über mich", "Experience": "Erfahrung", "Skills": "Kenntnisse",
+        "Projects": "Projekte", "Languages": "Sprachen", "Services": "Leistungen",
+        "Contact": "Kontakt", "Contact Me": "Kontakt",
+        "Lead Data Engineer building cloud-native data platforms on AWS":
+            "Lead Data Engineer für cloud-native Datenplattformen auf AWS",
+        "AWS Data Platform Architecture Review": "Architektur-Review: AWS-Datenplattform",
+        "Pipeline Build / Rescue Sprint": "Pipeline-Aufbau / Rettungs-Sprint",
+        "Data Quality, Airflow Reliability & AWS Cost Audit":
+            "Audit: Datenqualität, Airflow-Zuverlässigkeit & AWS-Kosten",
+        "Custom Automation Software, Built to Order": "Automatisierungssoftware nach Maß",
+        "Send Message": "Nachricht senden", "or email me directly": "oder direkt per E-Mail",
+        "Name": "Name", "Email": "E-Mail", "Message": "Nachricht"
+    };
+    var lead = document.querySelector('#services .lead');
+    var leadEn = lead ? lead.innerHTML : '';
+    var leadDe = 'Ich übernehme neben meiner Haupttätigkeit eine begrenzte Zahl von Senior-Engagements — ' +
+        'typischerweise <strong>5–8 Stunden pro Woche, remote und async-first</strong>, mit vorab vereinbarten ' +
+        'Terminen. Klarer schriftlicher Umfang und Festpreis vor Beginn; kein On-Call, kein Same-Day-Turnaround, ' +
+        'keine Übergaben. Tagessatz <strong>800 €</strong> (≈ 100 €/Stunde).';
+    var contactLead = document.querySelector('#contact .lead');
+    var contactEn = contactLead ? contactLead.innerHTML : '';
+    var contactDe = 'Haben Sie ein Datenplattform-Problem, das zu einem der obigen Pakete passt? ' +
+        'Senden Sie eine Nachricht mit ein paar Zeilen zu Ihrem Stack und Zeitplan, oder schreiben Sie mir direkt per E-Mail.';
+    var els = document.querySelectorAll('nav .nav-link, h1, h2, #services .card-title, #contact label, #contact button, #contact a');
+    els.forEach(function (el) {
+        var t = el.textContent.trim();
+        if (de[t]) { el.setAttribute('data-i18n-en', t); el.setAttribute('data-i18n-de', de[t]); }
+    });
+    var btn = document.getElementById('langToggle');
+    function apply(lang) {
+        document.querySelectorAll('[data-i18n-en]').forEach(function (el) {
+            el.textContent = lang === 'de' ? el.getAttribute('data-i18n-de') : el.getAttribute('data-i18n-en');
+        });
+        if (lead) lead.innerHTML = lang === 'de' ? leadDe : leadEn;
+        if (contactLead) contactLead.innerHTML = lang === 'de' ? contactDe : contactEn;
+        document.documentElement.lang = lang;
+        btn.textContent = lang === 'de' ? 'EN' : 'DE';
+        try { localStorage.setItem('lang', lang); } catch (e) {}
+    }
+    var saved = 'en';
+    try { saved = localStorage.getItem('lang') || 'en'; } catch (e) {}
+    apply(saved);
+    btn.addEventListener('click', function () {
+        apply(document.documentElement.lang === 'de' ? 'en' : 'de');
+    });
+})();
 </script>
 </body>
 

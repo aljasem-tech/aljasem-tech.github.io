@@ -723,7 +723,7 @@
             if (lang === 'de') {
                 if (key.indexOf('Lead Data Engineer at Hella Gutmann Solutions with a strong focus') === 0) n.nodeValue = aboutDe + ' ';
                 else if (key.indexOf(', a free multilingual Alexa skill') === 0) n.nodeValue = about2De;
-                else if (de[key]) n.nodeValue = n._en.replace(key, de[key]);
+                else if (de[key]) n.nodeValue = (n._en.match(/^\s*/)[0]) + de[key] + (n._en.match(/\s*$/)[0]);
             } else {
                 n.nodeValue = n._en;
             }

@@ -34,6 +34,9 @@ ul.feat{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:re
 ul.feat li{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
 .warn{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:20px}
 .warn h2{margin-top:0}
+.shots{display:grid;gap:24px}.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+figure{margin:0}figure img{display:block;width:100%;height:auto;border:1px solid var(--border);border-radius:12px}
+figcaption{color:var(--muted);font-size:.95rem;margin-top:8px}
 code{background:#f1f5f9;padding:2px 6px;border-radius:6px;font-family:Consolas,monospace}
 footer{padding:40px 0;text-align:center;color:var(--muted);font-size:.95rem}
 footer a{color:var(--muted)}
@@ -46,7 +49,7 @@ footer a{color:var(--muted)}
 <h1>Personalised PDFs for every student — automatically</h1>
 <p class="sub">You have a Word template and a class list in Excel? Serienblatt creates a separate PDF for every student — with their name in the header, footer and as a watermark. No copying, no renaming by hand.</p>
 <a class="btn" href="#download">Request a trial</a>
-<p class="note">For Windows · Microsoft Word required · No installation needed</p>
+<p class="note">For Windows · Microsoft Word required · Program in German only · No installation needed</p>
 </header>
 
 <section>
@@ -55,6 +58,19 @@ footer a{color:var(--muted)}
 <div class="card"><span class="num">1</span><h3>Prepare your Word template</h3><p>Write your document as usual and put placeholders like <code>{{NAME}}</code> or <code>{{COURSE}}</code> wherever details change per student.</p></div>
 <div class="card"><span class="num">2</span><h3>Select your Excel list</h3><p>A simple table with one row per student and one column per placeholder — for example name, course and ID.</p></div>
 <div class="card"><span class="num">3</span><h3>Get your PDFs</h3><p>One click, and a finished, personalised PDF for every student appears in the output folder.</p></div>
+</div>
+</section>
+
+<section>
+<h2>What it looks like</h2>
+<p>The program itself is in German only: menus, messages and manual. Your template and your list can be in English; only the automatic salutation (“Sehr geehrte Frau …”) is always German.</p>
+<div class="shots">
+<figure><a href="assets/img/serienblatt/hauptfenster.png"><img src="assets/img/serienblatt/hauptfenster.png" width="1313" height="1080" loading="lazy" alt="Main window of Serienblatt with Word template, Excel list and list of results"/></a><figcaption>Select the template and the list, then click “PDFs generieren” (generate PDFs).</figcaption></figure>
+<figure><a href="assets/img/serienblatt/fertige-pdfs.png"><img src="assets/img/serienblatt/fertige-pdfs.png" width="1510" height="1080" loading="lazy" alt="Two certificates of attendance with different names in the header, footer and watermark"/></a><figcaption>The result: a separate PDF for every person.</figcaption></figure>
+<div class="pair">
+<figure><a href="assets/img/serienblatt/personen-auswaehlen.png"><img src="assets/img/serienblatt/personen-auswaehlen.png" width="1070" height="1080" loading="lazy" alt="Window for selecting individual people from the list"/></a><figcaption>Select individual people if you do not need the whole list.</figcaption></figure>
+<figure><a href="assets/img/serienblatt/einstellungen.png"><img src="assets/img/serienblatt/einstellungen.png" width="1070" height="1080" loading="lazy" alt="Settings for font size, colour and rotation of the watermark with a preview"/></a><figcaption>Adjust fonts, colours and the watermark.</figcaption></figure>
+</div>
 </div>
 </section>
 

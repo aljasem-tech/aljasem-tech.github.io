@@ -38,6 +38,11 @@ ul.feat li{background:var(--card);border:1px solid var(--border);border-radius:1
 figure{margin:0}figure img{display:block;width:100%;height:auto;border:1px solid var(--border);border-radius:12px}
 figcaption{color:var(--muted);font-size:.95rem;margin-top:8px}
 code{background:#f1f5f9;padding:2px 6px;border-radius:6px;font-family:Consolas,monospace}
+.form{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:24px;max-width:600px}
+.form label{display:block;font-weight:600;margin-bottom:16px}
+.form input,.form textarea{display:block;width:100%;margin-top:6px;padding:10px 12px;border:1px solid #94a3b8;border-radius:8px;font:inherit;color:inherit;background:#fff}
+.form .trap{display:none}
+.form button{border:0;cursor:pointer;font-family:inherit}
 footer{padding:40px 0;text-align:center;color:var(--muted);font-size:.95rem}
 footer a{color:var(--muted)}
 </style>
@@ -92,10 +97,18 @@ footer a{color:var(--muted)}
 </section>
 
 <section id="download">
-<h2>Download</h2>
-<p>You can get the current version directly from me — just send me a short message and I will send you the file with simple instructions.</p>
-<p><a class="btn" href="mailto:k.aljasem.tech@gmail.com?subject=Mergebee">Request the program</a></p>
-<p class="note">Need a custom version for your school or company — for example with your own logo or special templates? <a href="https://aljasem-tech.github.io/#services">Get in touch.</a></p>
+<h2>Request the program</h2>
+<p>Tell me briefly what you would like to use Mergebee for. I will reply by email. You can also use the form for questions and custom versions, for example with your own logo or special templates.</p>
+<form class="form" action="https://formspree.io/f/xjgnqdwr" method="POST">
+<input type="hidden" name="_subject" value="Mergebee: request (English page)"/>
+<input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true"/>
+<label>Name<input type="text" name="name" autocomplete="name" required/></label>
+<label>Email address<input type="email" name="_replyto" autocomplete="email" required/></label>
+<label>Message<textarea name="message" rows="4" required></textarea></label>
+<button class="btn" type="submit">Send message</button>
+<p class="note">Your details are sent to me through the service Formspree and used only to answer your request. More in the <a href="datenschutz.html">privacy policy (German)</a>.</p>
+</form>
+<p>Or write directly to <strong style="user-select:all">k.aljasem.tech@gmail.com</strong></p>
 </section>
 
 <footer>

@@ -319,8 +319,7 @@ section h2::after {
     content: '';
     position: absolute;
     bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
+    left: 0;
     width: 60px;
     height: 4px;
     background: var(--primary-color);
@@ -638,4 +637,37 @@ footer .fab:hover {
 .stat-label {
     font-size: 0.8rem;
     color: var(--text-muted);
+}
+
+/* Outline buttons follow the theme colour, so they stay readable in light and dark mode */
+.btn-outline-primary {
+    --bs-btn-color: var(--primary-color);
+    --bs-btn-border-color: var(--primary-color);
+    --bs-btn-hover-bg: var(--primary-color);
+    --bs-btn-hover-border-color: var(--primary-color);
+    --bs-btn-active-bg: var(--primary-hover);
+    --bs-btn-active-border-color: var(--primary-hover);
+}
+
+.accordion {
+    --bs-accordion-bg: var(--bg-white);
+    --bs-accordion-color: var(--text-main);
+    --bs-accordion-btn-color: var(--text-main);
+}
+
+.project-shot {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    border-radius: 8px;
+}
+
+footer p a {
+    color: #cbd5e1;
+}
+
+/* Keep section headings clear of the sticky navbar */
+section[id] {
+    scroll-margin-top: 70px;
 }

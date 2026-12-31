@@ -44,6 +44,13 @@ code{background:#f1f5f9;padding:2px 6px;border-radius:6px;font-family:Consolas,m
 .form button{border:0;cursor:pointer;font-family:inherit}
 footer{padding:40px 0;text-align:center;color:var(--muted);font-size:.95rem}
 footer a{color:var(--muted)}
+.video{display:block;position:relative;max-width:720px;margin:0 auto;border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.video img{display:block;width:100%;height:auto}
+.video span{position:absolute;left:50%;top:77%;transform:translate(-50%,-50%);background:var(--blue);color:#fff;font-weight:600;padding:10px 24px;border-radius:10px;white-space:nowrap;box-shadow:0 4px 16px rgba(15,23,42,.35)}
+.video:hover span{background:#1d4ed8}
+.center{text-align:center}
+.faq details{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:10px}
+.faq summary{font-weight:600;cursor:pointer}.faq p{margin:10px 0 0;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -54,7 +61,13 @@ footer a{color:var(--muted)}
 <p class="sub">You have a Word template and a list in Excel? Mergebee creates a separate PDF for every person — for example certificates, confirmations, invitations or letters. No copying, no renaming by hand.</p>
 <a class="btn" href="https://apps.microsoft.com/detail/9P5FV0ZKGD53?hl=en">Try it free for 15 days</a>
 <p class="note">For Windows · Microsoft Word required · In English and German · <a href="#contact">Ask a question</a></p>
-</header><section><h2>Watch the video</h2><p><a class="btn" href="https://youtu.be/W7AxCGDWor0">▶ Watch the video</a></p><p><a href="https://www.youtube.com/playlist?list=PLZoTcNfoPpCE">All videos (playlist)</a></p><p><a class="btn" href="https://apps.microsoft.com/detail/9p5fv0zkgd53">Mergebee for Windows – try free for 15 days</a></p></section>
+</header>
+
+<section>
+<h2 class="center">See Mergebee in action</h2>
+<a class="video" href="https://youtu.be/W7AxCGDWor0"><img src="assets/img/mergebee/en-video.jpg" width="1280" height="720" alt="Certificate with the placeholders NAME and COURSE"/><span>▶ Watch the video on YouTube</span></a>
+<p class="note center"><a href="https://www.youtube.com/playlist?list=PLZoTcNfoPpCE">All videos</a></p>
+</section>
 
 <section>
 <h2>How it works</h2>
@@ -120,6 +133,16 @@ footer a{color:var(--muted)}
 <p>You install Mergebee from the Microsoft Store and can use all features free for 15 days. If you like it, you buy it there with a one-time payment. It is not a subscription. The Store shows the price for your country and installs updates automatically.</p>
 <p>In the Store, choose the <strong>free trial</strong>. The desktop version of Microsoft Word must be installed on your PC; Word in the browser is not enough.</p>
 <a class="btn" href="https://apps.microsoft.com/detail/9P5FV0ZKGD53?hl=en">Open in the Microsoft Store</a>
+</section>
+
+<section id="faq" class="faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Do I need Microsoft Word?</summary><p>Yes. The desktop version of Word must be installed on your PC. Word in the browser and LibreOffice are not enough. You only need Excel to edit your list.</p></details>
+<details><summary>Does Mergebee run on a Mac?</summary><p>No. Mergebee only runs on Windows 10 and 11, not on a Mac, iPad or Chromebook.</p></details>
+<details><summary>What can I use in the free trial?</summary><p>All features, for 15 days. Choose the free trial in the Microsoft Store. You need a Microsoft account.</p></details>
+<details><summary>What does Mergebee cost after that?</summary><p>You pay once in the Microsoft Store. It is not a subscription. The Store shows the price for your country.</p></details>
+<details><summary>Are my lists uploaded?</summary><p>No. Mergebee processes your lists and documents only on your PC. If your output folder is in OneDrive or another cloud storage, that service uploads the PDFs. More in the <a href="mergebee-privacy.html">privacy policy for Mergebee</a>.</p></details>
+<details><summary>Can I use Mergebee on several PCs?</summary><p>Schools and educational institutions can get a yearly license for this. Please <a href="#contact">write to me</a> and tell me how many PCs you have.</p></details>
 </section>
 
 <section id="contact">

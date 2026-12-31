@@ -44,6 +44,13 @@ code{background:#f1f5f9;padding:2px 6px;border-radius:6px;font-family:Consolas,m
 .form button{border:0;cursor:pointer;font-family:inherit}
 footer{padding:40px 0;text-align:center;color:var(--muted);font-size:.95rem}
 footer a{color:var(--muted)}
+.video{display:block;position:relative;max-width:720px;margin:0 auto;border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.video img{display:block;width:100%;height:auto}
+.video span{position:absolute;left:50%;top:77%;transform:translate(-50%,-50%);background:var(--blue);color:#fff;font-weight:600;padding:10px 24px;border-radius:10px;white-space:nowrap;box-shadow:0 4px 16px rgba(15,23,42,.35)}
+.video:hover span{background:#1d4ed8}
+.center{text-align:center}
+.faq details{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:10px}
+.faq summary{font-weight:600;cursor:pointer}.faq p{margin:10px 0 0;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -54,7 +61,13 @@ footer a{color:var(--muted)}
 <p class="sub">Sie haben eine Word-Vorlage und eine Liste in Excel? Mergebee erstellt daraus für jede Person ein eigenes PDF — zum Beispiel Zertifikate, Bestätigungen, Einladungen oder Briefe. Kein Kopieren, kein Umbenennen von Hand.</p>
 <a class="btn" href="https://apps.microsoft.com/detail/9P5FV0ZKGD53?hl=de">15 Tage kostenlos testen</a>
 <p class="note">Für Windows · Microsoft Word erforderlich · Deutsch und Englisch · <a href="#kontakt">Frage stellen</a></p>
-</header><section><h2>Video ansehen</h2><p><a class="btn" href="https://youtu.be/rlc2AY6LI5U">▶ Video ansehen</a></p><p><a href="https://www.youtube.com/playlist?list=PLZoTcNfoPpCE">Alle Videos (Playlist)</a></p><p><a class="btn" href="https://apps.microsoft.com/detail/9p5fv0zkgd53">Mergebee für Windows – 15 Tage kostenlos testen</a></p></section>
+</header>
+
+<section>
+<h2 class="center">Mergebee im Video</h2>
+<a class="video" href="https://youtu.be/rlc2AY6LI5U"><img src="assets/img/mergebee/de-video.jpg" width="1280" height="720" alt="Zertifikat mit den Platzhaltern NAME und KURS"/><span>▶ Video auf YouTube ansehen</span></a>
+<p class="note center"><a href="https://www.youtube.com/playlist?list=PLZoTcNfoPpCE">Alle Videos</a></p>
+</section>
 
 <section>
 <h2>So einfach geht es</h2>
@@ -125,6 +138,16 @@ footer a{color:var(--muted)}
 <p>Sie installieren Mergebee über den Microsoft Store und können 15 Tage lang alle Funktionen kostenlos nutzen. Wenn es Ihnen gefällt, kaufen Sie es dort einmalig für 39,99 €. Es ist kein Abo. Updates kommen automatisch über den Store.</p>
 <p>Wählen Sie im Store die <strong>kostenlose Testversion</strong>. Auf dem PC muss Microsoft Word als Desktop-Version installiert sein; Word im Browser reicht nicht aus.</p>
 <a class="btn" href="https://apps.microsoft.com/detail/9P5FV0ZKGD53?hl=de">Im Microsoft Store öffnen</a>
+</section>
+
+<section id="faq" class="faq">
+<h2>Häufige Fragen</h2>
+<details><summary>Brauche ich Microsoft Word?</summary><p>Ja. Auf dem PC muss Word als Desktop-Version installiert sein. Word im Browser und LibreOffice reichen nicht aus. Excel brauchen Sie nur, um Ihre Liste zu bearbeiten.</p></details>
+<details><summary>Läuft Mergebee auch auf dem Mac?</summary><p>Nein. Mergebee läuft nur unter Windows 10 und 11, nicht auf Mac, iPad oder Chromebook.</p></details>
+<details><summary>Was kann ich in der Testversion nutzen?</summary><p>Alle Funktionen, 15 Tage lang. Wählen Sie dafür im Microsoft Store die kostenlose Testversion. Sie brauchen ein Microsoft-Konto.</p></details>
+<details><summary>Was kostet Mergebee danach?</summary><p>Einmalig 39,99 € im Microsoft Store. Es ist kein Abo.</p></details>
+<details><summary>Werden meine Listen hochgeladen?</summary><p>Nein. Mergebee verarbeitet Ihre Listen und Dokumente nur auf Ihrem PC. Liegt Ihr Ausgabeordner in OneDrive oder einem anderen Cloud-Speicher, lädt dieser die PDFs hoch. Mehr dazu in der <a href="mergebee-privacy.html">Datenschutzerklärung für Mergebee</a>.</p></details>
+<details><summary>Kann ich Mergebee auf mehreren PCs einsetzen?</summary><p>Schulen und Bildungseinrichtungen können dafür eine Jahreslizenz erhalten. Alles Weitere steht auf der <a href="mergebee-schulen.html">Seite für Schulen und ihre IT</a>. Sie sind keine Schule? Dann <a href="#kontakt">schreiben Sie mir</a> bitte.</p></details>
 </section>
 
 <section id="kontakt">
